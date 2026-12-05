@@ -1,0 +1,6 @@
+../Core/Src/i2c_lcd.c:13:13:LCD_SendCmd	32	static
+../Core/Src/i2c_lcd.c:26:13:LCD_SendData	32	static
+../Core/Src/i2c_lcd.c:39:6:LCD_Init	16	static
+../Core/Src/i2c_lcd.c:54:6:LCD_Clear	8	static
+../Core/Src/i2c_lcd.c:59:6:LCD_SetCursor	24	static
+../Core/Src/i2c_lcd.c:64:6:LCD_Print	16	static

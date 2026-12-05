@@ -1,0 +1,6 @@
+../Core/Src/i2c_lcd.c:13:13:LCD_SendCmd	1
+../Core/Src/i2c_lcd.c:26:13:LCD_SendData	1
+../Core/Src/i2c_lcd.c:39:6:LCD_Init	1
+../Core/Src/i2c_lcd.c:54:6:LCD_Clear	1
+../Core/Src/i2c_lcd.c:59:6:LCD_SetCursor	2
+../Core/Src/i2c_lcd.c:64:6:LCD_Print	2
